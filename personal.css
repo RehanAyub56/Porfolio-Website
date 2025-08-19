@@ -1,0 +1,130 @@
+.background{
+    background-image: url("image/background.jpg");
+    background-size: cover;
+    background-repeat: none;
+    background-position: center;
+    background-attachment: fixed;
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100; 
+  width: 100%;
+}
+
+#ulofbar{
+background-color: blue;
+display: flex;
+gap: clamp(20px, 5vw, 70px);
+align-items: center;
+
+
+justify-content: flex-end;
+justify-content: center;
+grid-auto-flow: column;
+gap: 1rem;
+height: 100px;
+flex-wrap: nowrap;  /* Prevents wrapping */
+    overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+    ul {
+       
+        gap: 2px;
+    }
+
+    nav ul li a {
+        width: 80%;
+        text-align: center;
+    }
+}
+
+nav ul li a{
+    
+
+
+font-weight: bold;
+background-color: black;
+color: white;
+border: 1px solid black;
+padding: 9px;
+border-radius: 7px;
+color: antiquewhite;
+text-decoration: none;
+}
+li{
+  list-style: none;  
+}
+#end{
+color: white;
+background-color:rgb(7, 6, 6);
+height: 80px;
+text-align:center;
+font-size: 30px;
+text-transform: capitalize;
+   
+}
+#picturediv{
+height: 200px;
+
+margin-top: 50px;
+display: flex;
+justify-content: end;
+align-items: center;
+width: 98%;
+transform: translateX(10px);
+border-radius: 14px;
+}
+#picture{
+   
+    width: 15%;
+    height: 240px;
+    border-radius: 10%;
+
+}
+img{
+    height: 239px;
+}
+#image{
+    position: relative;
+    left: 160px;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    width: 21vw;
+    border-radius: 41px;
+    border: solid black 5px;
+}
+#image3{
+     position: relative;
+    left: 751px;
+    top: 40px;
+    display: flex;
+    justify-content: start;
+    box-shadow: 15px 15px 15px;
+    padding: 23px;
+    background-color: blue;
+    border: solid black 5px;
+    width: 43vw;
+    border-radius: 20px;
+}
+#outeredu{
+   
+     display: flex; 
+    justify-content: center;
+    align-items: center;
+    gap: 20px; 
+}
+#education{
+    background-color: blue;
+    height: 200px;
+    border: solid black 4px;
+    margin: 9px;
+    width: 23%;
+  
+    border-radius: 15px;
+    color: white;
+       box-shadow: 3px 2px 14px 6px black;
+}

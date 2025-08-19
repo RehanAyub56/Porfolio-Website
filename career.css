@@ -1,0 +1,124 @@
+.background{
+    background-image: url("image/background.jpg");
+    background-size: cover;
+    background-repeat: none;
+    background-position: center;
+    background-attachment: fixed;
+}
+#end{
+color: white;
+background-color:rgb(7, 6, 6);
+height: 80px;
+text-align:center;
+font-size: 30px;
+text-transform: capitalize;
+   
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100; 
+  width: 100%;
+}
+
+ol{
+background-color: blue;
+display: flex;
+gap: clamp(20px, 5vw, 70px);
+align-items: center;
+
+
+justify-content: flex-end;
+justify-content: center;
+grid-auto-flow: column;
+gap: 1rem;
+height: 100px;
+flex-wrap: nowrap;  /* Prevents wrapping */
+    overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+    ol {
+       
+        gap: 2px;
+    }
+
+    nav ol li a {
+        width: 80%;
+        text-align: center;
+    }
+}
+
+nav ol li a{
+    
+
+
+font-weight: bold;
+background-color: black;
+color: white;
+border: 1px solid black;
+padding: 9px;
+border-radius: 7px;
+color: antiquewhite;
+text-decoration: none;
+}
+li{
+  list-style: none;  
+}
+
+
+
+
+        .container {
+          
+            max-width: 75%;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            text-align: center;
+            color: #034ea2;
+            
+        }
+        .goals-section, .quote-section {
+            margin-top: 30px;
+        }
+        .goals-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .goal-box {
+           background: #e8f0fe;
+    padding: 20px;
+    border-left: 5px solid #4A90E2;
+    border-radius: 8px;
+    position: relative;
+    left: 12.5%;
+    width: 153%;
+    box-shadow: black;
+    box-shadow: 5px 4px 8px 4px blue;
+    line-height: 34px;
+        }
+        .goal-box h3 {
+            margin-top: 0;
+        }
+        .quote-box {
+            background: #ffeaa7;
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 5px solid #fdcb6e;
+            border-radius: 8px;
+            text-align: center;
+            font-style: italic;
+            font-size: 1.2em;
+        }
+        @media(max-width: 600px) {
+            .goals-list {
+                grid-template-columns: 1fr;
+            }
+        }
